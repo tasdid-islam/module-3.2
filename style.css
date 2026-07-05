@@ -1,0 +1,53 @@
+#hade{text-align: center;
+height: 260px;
+background-color: blanchedalmond;
+}
+*{background-color: aqua;}
+
+
+.box{
+
+margin: 5px;   
+ padding:10px 10px 15px 20px;
+border: 2px solid gray
+
+}
+.box{
+background-color: burlywood;
+border-radius: 20px;
+}
+.bod{
+    display:flex
+}
+.left{
+    width: 50%;
+    background-color: rgb(151, 119, 180);
+    padding: 20px;
+    margin: 5px;
+ border: 5px solid rgb(84, 83, 50);
+border-radius: 20px;
+}
+.right{
+    display: none;
+    width: 50%;
+    background-color: rgb(158, 138, 177);
+    padding: 20px;
+    margin: 5px;
+    border: 5px solid rgb(170, 190, 139);
+    border-radius: 20px;
+    
+}
+.jena{
+    background-color: darkgray;
+    border: 3px solid gray;
+    height: 30px;
+   /* top: 100px; */
+    padding: 30px 20px 30px 20px;
+    text-align: center;
+    margin: 10px;
+    border-radius: 20px;
+
+}
+#jena{
+    visibility: hidden;
+}
